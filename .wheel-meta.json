@@ -1,0 +1,22 @@
+{
+  "wheel_id": 981,
+  "structure": "umbrella",
+  "slug": "goldcoastgaragedoorrepairs-112",
+  "project": "garage-door-repair-gold-coast-maintenance-3de9fd0fc4bc9d83cec22",
+  "parent_t1_ref": "goldcoastgaragedoorrepairs-155",
+  "node_role": "feeder",
+  "money_target": "goldcoastgaragedoorrepairs.com.au",
+  "primary_kw": "garage door repair gold coast maintenance",
+  "intended_url": "https://aumedia.neocities.org/garage-door-repair-gold-coast-maintenance-3de9fd0fc4bc9d83cec22/",
+  "tier": "T2",
+  "writeback_nonce": "70f7252e371aa80e",
+  "links": [
+    {
+      "target_url": "https://sitesau.github.io/goldcoastgaragedoorrepairs-155/",
+      "anchor": "garage door repair gold coast council and approvals",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "exact"
+    }
+  ]
+}
